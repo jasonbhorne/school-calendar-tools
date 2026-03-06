@@ -1,6 +1,8 @@
 # School Calendar Tools
 
-Tools for managing school district calendars, built for macOS.
+Tools that reduce school calendar production from a multi-day manual process to a single command. The calendar shifter preserves all Excel formatting (merged cells, colors, borders, print areas) that standard libraries destroy, and the weekly calendar generator turns macOS Calendar events into a formatted Word document automatically.
+
+Built for macOS.
 
 ## The Problem with openpyxl and School Calendars
 
@@ -70,6 +72,13 @@ Set `OUTPUT_DIR` to control where the file is saved (defaults to `~/Documents`):
 ```bash
 OUTPUT_DIR=~/Desktop python3 weekly_calendar.py
 ```
+
+## Impact
+
+- **Calendar production reduced from days to seconds**: what previously required manually rebuilding a 12-month grid with correct day alignment now runs as a single command
+- **Zero formatting loss**: every font, color, border, merged cell, and print setting survives the year shift, eliminating hours of manual reformatting
+- **Any district can use it**: the script auto-detects year references and works with any Excel calendar layout, not just one specific template
+- **Weekly calendar automation** eliminates the Monday morning routine of manually compiling the week's events
 
 ## Requirements
 
